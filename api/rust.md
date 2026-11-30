@@ -17,7 +17,7 @@ source](https://github.com/wickra-lib/wickra-terminal#quickstart).
 
 ```bash
 cargo install wickra-terminal   # the native TUI
-cargo add terminal-core         # the core, to build your own front-end
+cargo add wickra-terminal-core         # the core, to build your own front-end
 ```
 
 ```rust
