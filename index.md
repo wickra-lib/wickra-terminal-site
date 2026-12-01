@@ -1,15 +1,17 @@
 ---
 layout: home
-title: Wickra Terminal — a streaming trading terminal with TUI and Web renderers
+title: "Wickra Terminal — streaming trading terminal, TUI and Web"
 titleTemplate: false
 
 hero:
-  name: "Wickra Terminal"
+  name: "Wickra Terminal "
   text: "One core. Ten languages. Two renderers."
   tagline: "A streaming trading terminal on the Wickra core — live charts, order-book, tape and 497 indicators — with a native TUI and a Web front-end as two renderers over the same logic."
   image:
     src: /wickra-mark.svg
     alt: Wickra Terminal
+    width: 320
+    height: 320
   actions:
     - theme: brand
       text: View on GitHub
