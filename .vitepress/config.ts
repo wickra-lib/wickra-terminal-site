@@ -1,3 +1,4 @@
+import { fileURLToPath } from 'node:url'
 import { defineConfig } from 'vitepress'
 import { applySeo, productSite, sitemapItems } from './seo'
 import wasm from 'vite-plugin-wasm'
@@ -221,6 +222,15 @@ export default defineConfig({
   },
 
   vite: {
+    resolve: {
+      // The home page's root as a <main> landmark (theme/HomeMain.vue).
+      alias: [
+        {
+          find: /^.*\/VPHome\.vue$/,
+          replacement: fileURLToPath(new URL('./theme/HomeMain.vue', import.meta.url)),
+        },
+      ],
+    },
     // wickra-wasm is a wasm-pack `--target bundler` build: its JS glue does
     // `import * as wasm from './wickra_wasm_bg.wasm'` and expects the bundler
     // to instantiate the module and expose its exports. vite-plugin-wasm does
