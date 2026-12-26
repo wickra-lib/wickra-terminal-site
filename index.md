@@ -151,5 +151,5 @@ computes on, which is why the terminal shows exactly the numbers a backtest or a
 strategy would see. It does not depend on the backtester itself; the shared core is
 what makes the numbers agree.
 
-> Wickra Terminal is a software library, not a trading system, and gives no financial
-> advice — use at your own risk.
+> The terminal shows a market; it does not tell you what to do in it.
+> The [Wickra disclaimer](https://wickra.org/about#disclaimer) applies.

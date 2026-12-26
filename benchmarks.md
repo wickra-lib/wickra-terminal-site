@@ -3,7 +3,7 @@ title: Benchmarks
 description: What Wickra Terminal costs per tick — folding a trade, applying a depth diff, building every panel's view-model, and crossing the FFI boundary — measured with criterion.
 ---
 
-# Benchmarks
+# Wickra Terminal benchmarks
 
 A trading terminal's frame budget is dominated by the terminal's own CPU work —
 folding feed events into state and building the per-frame view-models — not by
@@ -11,15 +11,9 @@ rendering. The TUI draws a few kilobytes; the browser canvas is GPU-composited.
 So these measure that **core work per tick**, to show it never becomes the
 bottleneck under a fast feed.
 
-::: tip Looking for the indicator library's numbers?
-This page is about the terminal. Wickra's own indicator benchmarks — the
-comparison against TA-Lib, talipp, pandas-ta and the other Rust TA crates —
-live at [wickra.org](https://wickra.org).
-:::
-
 ## What is measured
 
-The `terminal-bench` crate (criterion) covers five paths, one benchmark each:
+The `wickra-terminal-bench` crate (criterion) covers five paths, one benchmark each:
 
 - **`fold_trade`** — folding one trade into `AppState`: the tape, the footprint,
   the price history, the candle builder and every configured indicator.

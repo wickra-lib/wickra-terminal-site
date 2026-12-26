@@ -30,12 +30,13 @@ own front-end on the same core.
 
 ## Open source
 
-Released under the **MIT OR Apache-2.0** license — permissive, OSI-approved, free for
-any use including commercial. Source, issues and releases on
-[GitHub](https://github.com/wickra-lib/wickra-terminal).
+The core, the ratatui TUI and the web front-end share
+[one repository](https://github.com/wickra-lib/wickra-terminal). License:
+[MIT](https://github.com/wickra-lib/wickra-terminal/blob/main/LICENSE-MIT) or
+[Apache-2.0](https://github.com/wickra-lib/wickra-terminal/blob/main/LICENSE-APACHE).
 
 ## Disclaimer
 
-Wickra Terminal is a software library, **not** a trading system, and is provided
-**as-is with no warranty**. Live execution is opt-in and testnet-first; the terminal
-gives no financial advice. Use it at your own risk.
+Live execution is opt-in and testnet-first; what you see on a chart is data, not a
+recommendation.
+The [Wickra disclaimer](https://wickra.org/about#disclaimer) applies.
