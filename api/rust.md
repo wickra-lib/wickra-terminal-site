@@ -21,7 +21,7 @@ cargo add wickra-terminal-core         # the core, to build your own front-end
 ```
 
 ```rust
-use terminal_core::{Config, SourceSpec, Symbol, Terminal};
+use wickra_terminal_core::{Config, SourceSpec, Symbol, Terminal};
 
 let mut config = Config::default_layout();
 config.sources = vec![SourceSpec::Synth { seed: 1 }];
