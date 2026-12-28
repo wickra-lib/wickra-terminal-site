@@ -17,11 +17,11 @@ source](https://github.com/wickra-lib/wickra-terminal#quickstart).
 
 ```bash
 cargo install wickra-terminal   # the native TUI
-cargo add terminal-core         # the core, to build your own front-end
+cargo add wickra-terminal-core         # the core, to build your own front-end
 ```
 
 ```rust
-use terminal_core::{Config, SourceSpec, Symbol, Terminal};
+use wickra_terminal_core::{Config, SourceSpec, Symbol, Terminal};
 
 let mut config = Config::default_layout();
 config.sources = vec![SourceSpec::Synth { seed: 1 }];
