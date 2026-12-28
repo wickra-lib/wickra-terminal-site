@@ -1,9 +1,8 @@
 name: Indicator counts
 
-# The site restates two numbers it does not own: how many of the Wickra
-# indicators the terminal reaches, and how many the library ships. Nothing
-# checked either, and both drifted -- the terminal's sat at 460 while that
-# repository said 457, stale twice over and noticed only by hand.
+# The site restates a number it does not own: how many of the Wickra indicators
+# the terminal reaches. Nothing checked it, and it drifted -- it sat at 460 while
+# that repository said 457, stale twice over and noticed only by hand.
 #
 # The terminal guards its own copies with a marker and a test. This is the same
 # check across a repository boundary, reading the marker rather than restating
@@ -11,11 +10,6 @@ name: Indicator counts
 #
 # On a schedule as well as on push, because the number changes in the OTHER
 # repository: a push here is not the event that makes this site wrong.
-#
-# Expect this to fail until wickra-terminal's second-audit branch merges. The
-# site already carries the corrected 455; that repository's main still says 460,
-# and the two disagreeing is exactly what this reports. It goes green on merge,
-# with nothing to change here.
 on:
   schedule:
     - cron: "30 6 * * 1" # Mondays 06:30 UTC
